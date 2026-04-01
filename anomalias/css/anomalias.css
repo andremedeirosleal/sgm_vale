@@ -1,0 +1,306 @@
+textarea{
+    font-weight:normal;
+}
+.btnvale{
+    width:100px;
+    margin-bottom:10px;
+}
+
+.dados{
+    background-color: white !important;
+}	
+
+table.table-bordered > tbody > tr > td{
+    border:none !important;
+}
+
+.inner_table{
+    margin-right:5px; margin-left:5px; margin-bottom:5px;
+}
+
+#td_dados td{padding:5px}
+#tb_btns td{margin:2px; padding:2px}
+ 
+#form_anomalia{
+    display: flex;
+    flex-direction: column;
+}
+
+/*============= Formulário anomalias =================================*/
+
+/* linhas */
+
+.row_1{
+    display: flex;
+    justify-items: space-between;
+}
+
+.row_form{
+    display: flex;
+    justify-content: left;
+    margin-bottom: 5px;
+}
+
+.COMPLEMENTO_ATIVIDADE{
+    display: flex;
+    justify-content: left;
+    width: 410px;
+}
+
+.col_form{
+    display: flex;
+    flex-direction: column;
+    margin-right: 15px;
+}
+
+/*  Campos  */
+
+#ID_SISTEMA{
+    width: 100px;
+}
+
+#ID_ITEM_ANOMALIA{
+    width: 150px;
+}
+
+#DS_SOLUCAO{
+    width: 150px;
+}
+
+#DS_ATIVIDADE{
+    width: 300px;
+}
+
+#DS_COMPLEMENTAR_ATIVIDADE{
+    width: 500px;
+    height: 100px;
+}
+
+#NR_GRAU_URGENCIA{
+    width: 60px;
+}
+
+#NM_RESP_EXECUCAO{
+    width: 150px;
+}
+
+#ID_GRUPO{
+    width: 90px;
+    
+}
+
+#ID_LOCAL{
+    width: 80px;
+}
+
+#DS_LOCAL_INSTALACAO{
+    width: 300px;
+}
+
+#NR_QTD_TECNICOS{
+    width: 70px;
+}
+
+#NR_QTD_ELETRICISTAS{
+    width: 70px;
+}
+
+#DS_HR_DURACAO{
+    width: 100px;
+}
+
+#BL_IMPACTANTE{
+    width: 80px;
+}
+
+#DT_INSPECAO{
+    width: 100px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+#NR_OM  {
+    width: 150px;
+    margin-left: 10px;
+
+}
+
+#NR_KM{
+    width: 80px;
+}
+
+#NR_OM_SAP{
+    width: 150px;
+}
+
+#ID_SUPERVISAO{
+    width: 80px;
+}
+
+#DS_POSTE_INICIAL{
+    width: 80px;
+}
+
+#DS_TRECHO{
+    width: 100px;
+}
+
+#BL_DESLIG_ELR{
+    display: flex;
+    flex-direction: column;
+}
+
+.row_ltr{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 120px;
+}
+
+.DS_POSTE_FINAL{
+    margin-right: 40px;
+}
+
+#TP_TRANSPORTE{
+    display: flex;
+    flex-direction: column;
+}
+
+#DS_ACESSO_SKY{
+    width: 90px;
+}
+
+.row_transporte{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 120px;
+}
+
+.radio{
+    widows: 20px;
+    height: 20px;
+}
+
+.energia{
+    border: dashed 1px black;
+    padding-left: 5px;
+    height: 118px;
+}
+
+.col_energia{
+    width: 40%;
+}
+
+.ultma_row{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: -4px;
+    margin-bottomID_GRUPO: -4px;
+
+}
+
+#label_planejamento{
+    margin-top: 5px;
+    width: 90%;
+}
+
+.col_planejamento{
+    display: flex;
+    flex-direction: column;
+    width: 47%;
+}
+
+.planejamento{
+    border: 1px dashed black;
+    padding-left: 5px;
+
+}
+
+.row_planejamento{
+    display: flex;
+    flex-direction: row;   
+    padding-bottom: 10px;
+}
+
+.row_impactante{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 150px;
+}
+
+.row_material{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100px;
+    margin-left: 10px;
+}
+
+#tb_btns{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 5px;
+}
+
+.form-control{
+    margin:0px !important;
+    padding-top:0px !important;;
+    padding-bottom:0px !important;;
+    height:27px !important;
+}
+
+label{
+    margin:0px !important;
+}
+
+.btnvale{
+    display: inline !important;
+    margin: 5px;
+}
+
+.btn_form{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+#ID_ITEM_PRO{
+    width: 100px;
+}
+
+#ID_ANEXO_PRO{
+    width: 100px;
+}
+
+#DS_DESLIGAR_LTR{
+    width: 90px;
+}
+
+#modalmateriais, #modalposicoes{
+    z-index:9999 !important;
+}
+#modaladd_material{
+    z-index:1000 !important
+}	
+
+.dt_inspecao{
+    width: 220px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-right: 20px;
+}
+
+.nr_om{
+    width: 310px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-right: 15px;
+}

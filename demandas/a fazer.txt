@@ -1,0 +1,30 @@
+(x)incluir funcionalidade de adicionar executante na demanda
+(x)criar permissao admin to
+(x)importar banco para producao
+(x)alterar o nome do banco para maiusculo
+(X)conferir se id admin to eh igual na producao
+pegar copia das paginas em producao e passar para pendrive
+
+(X)alterar os arquivos ajax para maiusculo
+
+enviar e-mail automatico ao criar nova demanda 
+enviar e-mail automatico ao alterar informações
+
+(X)exibir informações de contato do solicitante ao clicar no nome
+substituir "controles ajax" e colocar sessao alteravel 
+
+implementar icone to
+implementar preenche selects de status e criticidade
+implementar contador de characteres
+criar contador de acessos
+exibir número de acessos aos portais
+INCLUIR bootstrap individual para cadastro de usuarios, consulta usuarios
+tirar das listas as demandas concluidas
+após atribuir executantes, acrescentar filtro no arquivo demandas_minhas
+função remove filtros
+checar permissoes
+filtro por datas
+ver funcionamento dos <br> no lugar de enter
+corrigier erro no ajax n'ao ter registros
+erro de acentuaçõo nos nomes da table executantes_demandas
+excluir demandas

@@ -1,0 +1,6 @@
+Ip Address: 	172.31.3.31
+Browser: 	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/85.0.4183.102 Safari/537.36
+Datetime: 	14/09/2020 08:29:55
+Error: 		
+Query: 
+CALL SP_SUB_SISTEMAS_SALVAR(NULL, "PN AUTOMÁTICA", 2);

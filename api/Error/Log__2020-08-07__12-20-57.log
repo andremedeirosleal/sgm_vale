@@ -1,0 +1,7 @@
+Ip Address: 	172.31.3.31
+Browser: 	Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:52.0) Gecko/20100101 Firefox/52.0
+Datetime: 	07/08/2020 12:20:57
+Error code: 	1318
+Error: 		Incorrect number of arguments for PROCEDURE GERAL.SP_SUB_SISTEMAS_OBTER; expected 1, got 2
+Query: 
+CALL SP_SUB_SISTEMAS_OBTER(NULL, NULL);

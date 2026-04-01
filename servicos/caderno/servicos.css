@@ -1,0 +1,39 @@
+.dataTables_filter input {
+	width:1px;
+	height:1px;
+	visibility:hidden;
+}
+
+.dataTables_length select {
+	border-radius:4px;
+	color:gray;
+}
+
+.table{	margin:0px; }
+.table tr:first-child td{
+	border-top: none;		
+}
+
+.btn-default{				
+	color: #007E7A;				
+	border: 1px solid #D0D0D2;
+	border-radius: 3px;
+}
+
+.coluna{
+	color:gray;
+	text-align:center;
+}
+
+.form-group{
+	padding-left:5px;
+	padding-right:5px;
+}
+
+.modal-backdrop{
+	opacity:0 !important;
+}		
+
+input:focus, textarea:focus, select:focus{
+	background:#FFFFEE;		
+}

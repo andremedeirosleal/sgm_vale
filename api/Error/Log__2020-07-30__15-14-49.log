@@ -1,0 +1,6 @@
+Ip Address: 	127.0.0.1
+Browser: 	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/84.0.4147.105 Safari/537.36
+Datetime: 	30/07/2020 15:14:49
+Error: 		
+Query: 
+CALL SP_SISTEMAS_SALVAR(NULL, "Teste", NULL);

@@ -1,0 +1,7 @@
+Ip Address: 	127.0.0.1
+Browser: 	Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:59.0) Gecko/20100101 Firefox/59.0
+Datetime: 	30/07/2020 18:33:16
+Error code: 	1146
+Error: 		Table 'LOCACAO.tbl_supervisoes' doesn't exist
+Query: 
+CALL SP_SUPERVISOES_OBTER(NULL);

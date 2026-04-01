@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+	
+	<meta charset="UTF-8">
+
+	<link rel="stylesheet" href="/lib/calendar/components/bootstrap3/css/bootstrap.min.css">
+	<link rel="stylesheet" href="/lib/calendar/components/bootstrap3/css/bootstrap-theme.min.css">
+	<link rel="stylesheet" href="/lib/calendar/css/calendar.css">
+
+	<style type="text/css">
+		.btn-twitter {
+			padding-left: 30px;
+			/*background: rgba(0, 0, 0, 0) url(https://platform.twitter.com/widgets/images/btn.27237bab4db188ca749164efd38861b0.png) -20px 9px no-repeat;*/
+		}
+		.btn-twitter:hover {
+			background-position:  -21px -16px;
+		}
+	</style>
+</head>
+<body>
+<div class="container">
+	
+
+	<div class="page-header">		
+		<div class="btn-group">
+			<button class="btn btn-default" data-calendar-nav="prev"><< Anterior</button>
+			<button class="btn btn-default" data-calendar-nav="today">Hoje</button>
+			<button class="btn btn-default" data-calendar-nav="next">Próximo >></button>
+		</div>
+		<div class="btn-group">
+			<button class="btn btn-default" data-calendar-view="year">Ano</button>
+			<button class="btn btn-default active" data-calendar-view="month">Mês</button>
+			<button class="btn btn-default" data-calendar-view="week">Semana</button>
+			<button class="btn btn-default" data-calendar-view="day">Dia</button>
+		</div>		
+
+	</div>
+	
+	<label class="checkbox">
+		<input type="checkbox" value="#events-modal" id="events-in-modal"> Open events in modal window
+	</label>
+	
+	<div class="col-md-9">
+		<div id="calendar"></div>
+	</div>
+		
+				
+			
+	<div class="modal fade" id="events-modal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+		<div class="modal-dialog">
+			<div class="modal-content">
+				<div class="modal-header">
+					<button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+					<h3 class="modal-title">Event</h3>
+				</div>
+				<div class="modal-body" style="height: 400px">
+				</div>
+				<div class="modal-footer">
+					<button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<script type="text/javascript" src="/lib/calendar/components/jquery/jquery.min.js"></script>
+	<script type="text/javascript" src="/lib/calendar/components/underscore/underscore-min.js"></script>
+	<script type="text/javascript" src="/lib/calendar/components/bootstrap3/js/bootstrap.min.js"></script>
+	<script type="text/javascript" src="/lib/calendar/components/jstimezonedetect/jstz.min.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/bg-BG.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/nl-NL.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/fr-FR.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/de-DE.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/el-GR.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/it-IT.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/hu-HU.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/pl-PL.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/pt-BR.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/ro-RO.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/es-CO.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/es-MX.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/es-ES.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/es-CL.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/es-DO.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/ru-RU.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/sk-SR.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/sv-SE.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/zh-TW.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/cs-CZ.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/ko-KR.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/id-ID.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/language/th-TH.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/calendar.js"></script>
+	<script type="text/javascript" src="/lib/calendar/js/app.js"></script>
+
+	
+</div>
+</body>
+</html>

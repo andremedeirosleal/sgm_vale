@@ -1,0 +1,6 @@
+Ip Address: 	172.31.3.31
+Browser: 	Mozilla/5.0 (Windows NT 10.0; WOW64; rv:52.0) Gecko/20100101 Firefox/52.0
+Datetime: 	14/09/2020 10:31:33
+Error: 		
+Query: 
+CALL SP_EQUIPAMENTOS_SALVAR(NULL, "CASE - B12", 12, 41);
